@@ -1,0 +1,17 @@
+[package]
+name = "droplet"
+version = "0.2.0"
+edition = "2021"
+description = "App launcher for niri (Wayland): GTK3 + gtk-layer-shell"
+license = "MIT"
+
+[dependencies]
+gtk = "0.18"
+gtk-layer-shell = { version = "0.8", features = ["v0_6"] }
+glib = { version = "0.18", features = ["v2_72"] }
+libc = "0.2"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

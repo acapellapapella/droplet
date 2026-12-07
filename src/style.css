@@ -1,0 +1,82 @@
+* { font-family: Onest; color: #ece0ee; }
+window { background: transparent; }
+
+.card {
+  background-color: rgba(20, 15, 20, 0.82);
+  border: 1px solid rgba(236, 224, 238, 0.08);
+  border-radius: 22px;
+  padding: 26px;
+  box-shadow: 0 10px 18px rgba(11, 6, 10, 0.5);
+  margin: 40px;
+}
+
+entry {
+  background: rgba(236, 224, 238, 0.07);
+  background-image: none;
+  color: #ffffff;
+  caret-color: #ffffff;
+  border: 1px solid rgba(236, 224, 238, 0.08);
+  border-radius: 6px 22px 22px 22px;
+  padding: 14px 18px;
+  font-family: Onest;
+  font-weight: 500;
+  font-size: 13pt;
+  box-shadow: none;
+  outline: none;
+  min-height: 0;
+  transition: border-color 200ms ease-out, background-color 200ms ease-out;
+}
+entry:focus { border-color: rgba(220, 195, 228, 0.30); box-shadow: none; }
+entry selection { background-color: rgba(220, 195, 228, 0.35); color: #ffffff; }
+entry.nomatch { border-color: rgba(196, 106, 128, 0.85); background-color: rgba(196, 106, 128, 0.12); }
+
+.section { color: #9a8a98; font-size: 9.5pt; margin: 18px 0 6px 6px; }
+.status { color: #c46a80; font-size: 9.5pt; margin-top: 10px; }
+.empty { color: #9a8a98; font-size: 10.5pt; }
+
+button { all: unset; }
+scrollbar { opacity: 0; min-width: 0; }
+
+.tile {
+  background-color: rgba(236, 224, 238, 0.06);
+  border: 1px solid transparent;
+  border-radius: 18px;
+  padding: 0 18px;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out;
+}
+.tile.selected {
+  background-color: rgba(236, 224, 238, 0.13);
+  background-image: linear-gradient(to bottom, rgba(236, 224, 238, 0.20), rgba(196, 160, 212, 0.10));
+  border-color: rgba(220, 195, 228, 0.45);
+  border-radius: 6px 22px 22px 22px;
+}
+.tile-text { font-weight: 500; font-size: 10.5pt; }
+.tile.selected .tile-text,
+.recent.selected .recent-text { color: #ffffff; }
+
+.recent {
+  border: 1px solid transparent;
+  border-radius: 14px;
+  padding: 0 4px 0 10px;
+  min-height: 34px;
+  transition: background-color 120ms ease-out, border-color 120ms ease-out;
+}
+.recent.selected {
+  background-color: rgba(236, 224, 238, 0.10);
+  border-color: rgba(220, 195, 228, 0.30);
+  border-radius: 5px 16px 16px 16px;
+}
+.recent-main { padding: 6px 0; }
+.recent-text { font-size: 10pt; color: #d6c8d6; }
+
+.forget {
+  opacity: 0;
+  padding: 4px;
+  border-radius: 10px;
+  margin: 5px 0;
+  transition: opacity 120ms ease-out;
+}
+.forget image { color: #9a8a98; }
+.recent.selected .forget { opacity: 1; }
+.forget:hover { background-color: rgba(196, 106, 128, 0.22); }
+.forget:hover image { color: #ffffff; }
